@@ -122,3 +122,41 @@ For complex requests (build, create, implement), ask minimum 3 strategic questio
 | `/status` | Check project status |
 | `/test` | Run tests |
 | `/ui-ux-pro-max` | Design with 50 styles, 21 palettes, 50 fonts |
+| `/sync-github` | Sync completed development phase to GitHub |
+
+## GitHub Automation
+
+**Agent**: `git-automation-specialist`
+
+**Purpose**: Keep GitHub repository synchronized with development phases
+
+**How to use**:
+```
+After completing a development phase, invoke:
+/sync-github --phase="phase-name"
+
+The agent will:
+1. ✅ Validate all changes (no secrets, TypeScript passes)
+2. 📝 Generate comprehensive commit message
+3. 📌 Stage and commit changes
+4. 🚀 Push to GitHub main branch
+5. 📊 Report completion with stats
+```
+
+**Available Phases**:
+- `setup-project` - Monorepo + Database setup ✅
+- `database-schema` - 15 tables with Drizzle ORM ✅
+- `web-app-scaffold` - React + Vite structure ✅
+- `auth-integration` - Auth.js with Google OAuth 🔄
+- `api-routes` - Backend API endpoints 📋
+- `member-dashboard` - User dashboard interface 📋
+- `reservation-engine` - Booking system 📋
+- `asaas-integration` - Billing integration 📋
+
+**Resources**:
+- Guide: [docs/git-automation-guide.md](docs/git-automation-guide.md)
+- Agent: [claude/agents/git-automation-specialist.md](claude/agents/git-automation-specialist.md)
+- Skill: [claude/skills/github-automation/SKILL.md](claude/skills/github-automation/SKILL.md)
+- Workflow: [claude/workflows/sync-github.md](claude/workflows/sync-github.md)
+
+**Repository**: https://github.com/byFrotz/webapp
