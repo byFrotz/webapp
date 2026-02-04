@@ -1,0 +1,31 @@
+{
+  "name": "cazamais",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cazamais - Coworking reservations platform with billing & multi-tenant management",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "start": "pnpm --filter web start",
+    "db:generate": "pnpm --filter @cazamais/db generate",
+    "db:migrate": "pnpm --filter @cazamais/db migrate",
+    "db:studio": "pnpm --filter @cazamais/db studio",
+    "db:seed": "pnpm --filter @cazamais/db seed",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "typescript": "^5.3.3",
+    "prettier": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=8"
+  }
+}

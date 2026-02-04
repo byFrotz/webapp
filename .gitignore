@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+pnpm-lock.yaml
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Build outputs
+dist/
+.output/
+.vercel/
+.vinxi/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+coverage/
+.nyc_output/
+
+# Database
+*.db
+*.db-journal
+
+# TanStack Start
+.tanstack/
+
+# Drizzle
+migrations/
+drizzle/
